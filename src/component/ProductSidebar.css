@@ -1,0 +1,50 @@
+.product-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 200px;
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.sidebar-btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #f3f4f6;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease-in-out;
+}
+
+.sidebar-btn:hover {
+  background: #e5e7eb;
+}
+
+.sidebar-btn.active {
+  background: #16a34a;
+  color: #fff;
+}
+
+/* Responsive (mobile: horizontal bar) */
+@media (max-width: 768px) {
+  .product-sidebar {
+    flex-direction: row;
+    width: 100%;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    background: white;
+    z-index: 20;
+  }
+
+  .sidebar-btn {
+    flex: 1;
+    text-align: center;
+    white-space: nowrap;
+  }
+}

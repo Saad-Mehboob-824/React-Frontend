@@ -1,0 +1,16 @@
+body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-width: 100vw;
+  height: 100vh; /* Ensure full height */
+  box-sizing: border-box; /* Include padding and border in width/height calculations */
+}
+.app-container {
+  width: 100%;
+  min-height: 100vh; /* Full viewport height */
+  display: block; /* Ensure it behaves as a block element */
+  position: relative; /* Establish positioning context */
+  top: 0; /* Pin to top */
+  left: 0; /* Pin to left */
+}

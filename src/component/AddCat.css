@@ -1,0 +1,120 @@
+/* Overlay background */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Modal card */
+.modal-box {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: slideUp 0.3s ease-in-out;
+}
+
+/* Title */
+.modal-box h2 {
+  margin-bottom: 1.2rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #222;
+  text-align: center;
+}
+
+/* Form fields */
+.modal-box input,
+.modal-box textarea {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.modal-box input:focus,
+.modal-box textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+/* Buttons container */
+.modal-box form button {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  margin-right: 8px;
+}
+
+/* Primary (submit) */
+.modal-box form button[type="submit"] {
+  background: #007bff;
+  color: white;
+}
+
+.modal-box form button[type="submit"]:hover {
+  background: #0056b3;
+}
+
+/* Secondary (cancel) */
+.modal-box form button[type="button"] {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.modal-box form button[type="button"]:hover {
+  background: #e0e0e0;
+}
+
+/* Upload button */
+.modal-box form button.upload-btn {
+  background: #28a745;
+  color: white;
+}
+
+.modal-box form button.upload-btn:hover {
+  background: #1e7e34;
+}
+
+/* Image preview */
+.modal-box img {
+  margin-top: 10px;
+  border-radius: 8px;
+  max-height: 120px;
+  object-fit: cover;
+  width: 100%;
+  border: 1px solid #eee;
+}
+
+/* Message */
+.modal-box p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+  color: #444;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
